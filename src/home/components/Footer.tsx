@@ -14,11 +14,11 @@ export default function Footer() {
                 <ShieldCheck className="w-4 h-4 text-sky-400" />
               </div>
               <span className="font-display font-bold text-lg tracking-tight text-white">
-                PLUMBING EMERGENCY SERVICE 24/7
+                Ellison’s Plumbing & Heating Inc.
               </span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm mb-6">
-              Dependable, straightforward 24/7 plumbing services based in Astoria, Queens. Upfront quotes and quality workmanship.
+              Dependable, straightforward 24/7 plumbing services based in West Long Branch, Monmouth County. Upfront quotes and quality workmanship.
             </p>
             <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
               <span>Prompt Local Service</span>
@@ -64,21 +64,21 @@ export default function Footer() {
             <ul className="space-y-3.5 text-xs text-slate-300">
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                <span>25-81 34th St, Astoria, NY 11103, United States</span>
+                <span>8 Locust Ave, West Long Branch, NJ 0744, United States</span>
               </li>
               <li className="flex items-start gap-3">
                 <MapPin className="w-4 h-4 text-sky-400 shrink-0 mt-0.5" />
-                <span>Based in Astoria, Queens — Serving Astoria & Surrounding Queens Neighborhoods</span>
+                <span>Based in West Long Branch, Monmouth County — Serving West Long Branch & Surrounding Monmouth County Neighborhoods</span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="w-4 h-4 text-sky-400 shrink-0" />
-                <a href="tel:+19176037751" className="hover:text-white font-mono transition-colors font-bold">
-                  (917) 603-7751
+                <a href="tel:+17327413547" className="hover:text-white font-mono transition-colors font-bold">
+                  (732) 741-3547
                 </a>
               </li>
               <li className="flex items-center gap-3">
                 <Clock className="w-4 h-4 text-sky-400 shrink-0" />
-                <span className="text-xs font-mono uppercase tracking-wider">Open 24/7 • 7 Days a Week</span>
+                <span className="text-xs font-mono uppercase tracking-wider">Prompt Local Service • 7 Days a Week</span>
               </li>
             </ul>
           </div>
@@ -86,9 +86,9 @@ export default function Footer() {
 
         {/* Bottom copyright - strictly NO social media links */}
         <div className="pt-8 border-t border-white/5 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500 font-mono gap-4">
-          <p>© {currentYear} Plumbing Emergency Service 24/7. All rights reserved.</p>
+          <p>© {currentYear} Ellison’s Plumbing & Heating Inc.. All rights reserved.</p>
           <div className="flex items-center gap-6 text-[11px]">
-            <span>Astoria • Queens, NYC Hub</span>
+            <span>West Long Branch • Monmouth County, NJ Hub</span>
           </div>
         </div>
       </div>

@@ -23,9 +23,9 @@ export default function Services() {
   const capabilities = [
     {
       num: '01',
-      title: '24/7 Emergency Plumbing',
+      title: 'Residential & Commercial Plumbing',
       description:
-        'Rapid response for burst pipes, sudden leaks, overflowing fixtures, and no-water emergencies — day or night, across Astoria and the surrounding Queens neighborhoods.',
+        'Rapid response for burst pipes, sudden leaks, overflowing fixtures, and no-water emergencies — day or night, across West Long Branch and the surrounding Monmouth County neighborhoods.',
       icon: AlertCircle,
       features: ['Around-the-clock dispatch', 'Careful, clean repairs', 'Estimate before work begins'],
     },
@@ -129,7 +129,7 @@ export default function Services() {
                   </ul>
 
                   <a
-                    href="tel:+19176037751"
+                    href="tel:+17327413547"
                     className="inline-flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-sky-400 hover:text-sky-300 transition-colors pt-2"
                   >
                     <span>Request Service</span>

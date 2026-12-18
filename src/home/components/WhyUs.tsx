@@ -6,7 +6,7 @@ export default function WhyUs() {
     {
       icon: Zap,
       title: 'Fast Local Response',
-      text: 'Based in Astoria, we serve Astoria and surrounding Queens neighborhoods and aim to get a technician to you quickly when you have a plumbing problem.',
+      text: 'Based in West Long Branch, we serve West Long Branch and surrounding Monmouth County neighborhoods and aim to get a technician to you quickly when you have a plumbing problem.',
     },
     {
       icon: Award,

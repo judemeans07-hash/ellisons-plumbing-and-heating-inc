@@ -19,7 +19,7 @@ export default function Reviews() {
     },
     {
       quote:
-        'Plumbing Emergency Services was by far one of the best plumbing corporations I’ve came across. They sent over Hector, one of the most helpful, straightforward individuals I’ve seen. If you need anything plumbing related without too much stress, call Plumbing Emergency Service.',
+        'Ellison’s Plumbing & Heating Inc. was by far one of the best plumbing corporations I’ve came across. They sent over Hector, one of the most helpful, straightforward individuals I’ve seen. If you need anything plumbing related without too much stress, call Plumbing Emergency Service.',
       author: 'Ali B.',
       label: 'Verified Customer',
       featured: false,
@@ -43,7 +43,7 @@ export default function Reviews() {
               Client Feedback
             </span>
             <h2 className="font-display text-3xl sm:text-5xl font-bold tracking-tight text-white">
-              Trusted by homeowners across Astoria & Queens.
+              Trusted by homeowners across West Long Branch & Monmouth County.
             </h2>
           </div>
           <div className="flex items-center gap-3 bg-slate-900/90 border border-white/10 px-5 py-3 rounded-lg shrink-0">
@@ -53,7 +53,7 @@ export default function Reviews() {
               ))}
             </div>
             <div className="h-4 w-[1px] bg-white/20" />
-            <span className="text-xs font-mono text-slate-300">4.8★ Rated (76 Google Reviews)</span>
+            <span className="text-xs font-mono text-slate-300">5.0★ Rated (4 Google Reviews)</span>
           </div>
         </div>
 

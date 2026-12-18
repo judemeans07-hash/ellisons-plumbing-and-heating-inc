@@ -30,7 +30,7 @@ export default function Contact() {
             viewport={{ once: true }}
             className="text-base sm:text-lg text-slate-300 max-w-xl mx-auto leading-relaxed"
           >
-            Don't let a small leak turn into costly water damage. Call our direct line for fast dispatch and upfront estimates in Astoria & surrounding Queens neighborhoods.
+            Don't let a small leak turn into costly water damage. Call our direct line for fast dispatch and upfront estimates in West Long Branch & surrounding Monmouth County neighborhoods.
           </motion.p>
         </div>
 
@@ -55,10 +55,10 @@ export default function Contact() {
 
           <div className="mb-8">
             <a
-              href="tel:+19176037751"
+              href="tel:+17327413547"
               className="font-display text-3xl sm:text-5xl font-extrabold text-white hover:text-sky-400 transition-colors tracking-tight block py-2"
             >
-              (917) 603-7751
+              (732) 741-3547
             </a>
             <span className="text-xs text-emerald-400 font-mono flex items-center justify-center gap-1.5 mt-2">
               <Zap className="w-3.5 h-3.5 fill-current" />
@@ -67,18 +67,18 @@ export default function Contact() {
 
           <div className="flex flex-col sm:flex-row items-center gap-3 w-full">
             <a
-              href="tel:+19176037751"
+              href="tel:+17327413547"
               className="w-full sm:flex-1 inline-flex items-center justify-center gap-3 py-4 px-6 rounded-lg bg-sky-500 hover:bg-sky-400 text-slate-950 font-bold text-sm tracking-wider uppercase transition-all shadow-xl shadow-sky-500/25 active:scale-98"
             >
               <Phone className="w-4 h-4 fill-current" />
-              <span>Call (917) 603-7751</span>
+              <span>Call (732) 741-3547</span>
             </a>
 
             <a
-              href="sms:+19176037751"
+              href="sms:+17327413547"
               className="w-full sm:flex-1 inline-flex items-center justify-center gap-2 py-4 px-6 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-white/15 font-semibold text-sm tracking-wider uppercase transition-all"
             >
-              <span>Text (917) 603-7751</span>
+              <span>Text (732) 741-3547</span>
             </a>
           </div>
 
@@ -87,7 +87,7 @@ export default function Contact() {
               <MapPin className="w-4 h-4 text-sky-400 mt-1 shrink-0" />
               <div>
                 <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">Physical Address</p>
-                <p className="text-sm font-semibold text-slate-200">25-81 34th St, Astoria, NY 11103</p>
+                <p className="text-sm font-semibold text-slate-200">8 Locust Ave, West Long Branch, NJ 0744</p>
               </div>
             </div>
 
@@ -95,7 +95,7 @@ export default function Contact() {
               <MapPin className="w-4 h-4 text-sky-400 mt-1 shrink-0" />
               <div>
                 <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">Service Area</p>
-                <p className="text-sm font-semibold text-slate-200">Astoria & Surrounding Queens Neighborhoods</p>
+                <p className="text-sm font-semibold text-slate-200">West Long Branch & Surrounding Monmouth County Neighborhoods</p>
               </div>
             </div>
 
@@ -103,7 +103,7 @@ export default function Contact() {
               <Clock className="w-4 h-4 text-sky-400 mt-1 shrink-0" />
               <div>
                 <p className="text-xs font-mono text-slate-400 uppercase tracking-wider">Hours of Operation</p>
-                <p className="text-sm font-semibold text-slate-200">Open 24/7 • 7 Days a Week</p>
+                <p className="text-sm font-semibold text-slate-200">Prompt Local Service • 7 Days a Week</p>
               </div>
             </div>
           </div>
