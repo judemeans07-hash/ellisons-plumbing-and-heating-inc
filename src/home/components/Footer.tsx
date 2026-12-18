@@ -78,7 +78,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Clock className="w-4 h-4 text-sky-400 shrink-0" />
-                <span className="text-xs font-mono uppercase tracking-wider">Prompt Local Service • 7 Days a Week</span>
+                <span className="text-xs font-mono uppercase tracking-wider">Prompt Local Service • 5 Days a Week</span>
               </li>
             </ul>
           </div>
