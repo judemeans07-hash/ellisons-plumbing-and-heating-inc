@@ -18,7 +18,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-slate-400 text-sm leading-relaxed max-w-sm mb-6">
-              Dependable, straightforward 24/7 plumbing services based in West Long Branch, Monmouth County. Upfront quotes and quality workmanship.
+              Dependable, straightforward prompt plumbing services based in West Long Branch, Monmouth County. Upfront quotes and quality workmanship.
             </p>
             <div className="flex items-center gap-2 text-xs font-mono text-slate-500">
               <span>Prompt Local Service</span>

@@ -5,30 +5,16 @@ export default function Reviews() {
   const reviews = [
     {
       quote:
-        'Called at 2 AM with only about two hours before I had to leave the apartment for a trip. My husband and I were super stressed out, but Hector was great! He calmly asked questions on the phone, gave realistic estimates and was upfront about the high price due to the hour of the day, and came and worked promptly. Was very professional and I would call this service again.',
-      author: 'Wendy I.',
-      label: 'Verified Customer',
+        'Glen Ellison and his son Glen Jr. went above & beyond to help with my plumbing needs. Very nice guys, honest, thorough. Glen searched for the parts I needed and kept me informed the whole way through. Reasonable price for the quality of service they provided. Highly recommend them.',
+      author: '',
+      label: '',
       featured: true,
     },
     {
       quote:
-        'Highly recommend Hector for any plumbing work. He’s always super responsive, quick to communicate, and consistently gives fair, reasonable pricing. A fast, honest, and reliable plumber is hard to find—Hector is definitely one of them.',
-      author: 'Orlando H.',
-      label: 'Verified Customer',
-      featured: false,
-    },
-    {
-      quote:
-        'Ellison’s Plumbing & Heating Inc. was by far one of the best plumbing corporations I’ve came across. They sent over Hector, one of the most helpful, straightforward individuals I’ve seen. If you need anything plumbing related without too much stress, call Plumbing Emergency Service.',
-      author: 'Ali B.',
-      label: 'Verified Customer',
-      featured: false,
-    },
-    {
-      quote:
-        'I needed to have my bathroom faucet replaced. They came out within a few hours to give me an estimate for the replacement. The estimate was very reasonable. I was told they will begin the work next morning. They arrived on time and did professional work and cleaned up afterwards. Would definitely use them next time for my plumbing needs.',
-      author: 'Willie E.',
-      label: 'Verified Customer',
+        'Thank you for such excellent service, we will be using your company in the near future.',
+      author: '',
+      label: '',
       featured: false,
     },
   ];
