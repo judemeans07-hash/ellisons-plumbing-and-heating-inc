@@ -39,7 +39,7 @@ export default function Reviews() {
               ))}
             </div>
             <div className="h-4 w-[1px] bg-white/20" />
-            <span className="text-xs font-mono text-slate-300">5.0★ Rated (4 Google Reviews)</span>
+            <span className="text-xs font-mono text-slate-300">5.0★ Rated (Verified Reviews)</span>
           </div>
         </div>
 
